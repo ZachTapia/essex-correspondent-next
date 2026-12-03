@@ -74,7 +74,7 @@ const Resources = () => {
           </a>
         </div> */}
 
-        <a href="/dpa/DPA-FAQs-10-14-2026.pdf" title="DPA FAQs">
+        <a href="/dpa/DPA-FAQs-12-01-2026.pdf" title="DPA FAQs">
             <Image
               src={image5}
               width={800}
